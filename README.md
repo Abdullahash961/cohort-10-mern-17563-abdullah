@@ -45,13 +45,6 @@ cohort-10-mern-17563-abdullah/
 └── README.md
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- **Node.js** v18+
-- **MySQL** 8.0+
-- **npm** or **yarn**
 
 ### 1. Clone the repository
 
@@ -76,21 +69,7 @@ npm start                # Starts on http://localhost:3000
 cd frontend
 npm install
 npm run dev              # Starts on http://localhost:5173
-```
 
-## API Endpoints
-
-| Method | Endpoint | Description | Auth |
-|--------|----------|-------------|------|
-| GET | `/api/health` | Health check | No |
-| POST | `/api/auth/register` | Register user | No |
-| POST | `/api/auth/login` | Login user | No |
-| GET | `/api/auth/me` | Get current user | Yes |
-| GET | `/api/notes` | Get all user notes | Yes |
-| POST | `/api/notes` | Create a note | Yes |
-| GET | `/api/notes/:id` | Get single note | Yes |
-| PUT | `/api/notes/:id` | Update a note | Yes |
-| DELETE | `/api/notes/:id` | Delete a note | Yes |
 
 ## Scripts
 
